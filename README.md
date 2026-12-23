@@ -94,9 +94,9 @@ I work where machine learning meets malware. I train models to detect threats, r
 I write about AI security, reverse engineering, malware analysis and GPU hardware on [Medium](https://medium.com/@ramadhanzome4), plus a series on AI from first principles. Recent:
 
 <!-- BLOG-POST-LIST:START -->
+- [My A100 Wasn’t Slow. It Was Overheating.](https://medium.com/@ramadhanzome4/my-a100-wasnt-slow-it-was-overheating-e3909021a383)
 - [Your Model Could Keep Learning. Here’s Why It Doesn’t.](https://medium.com/@ramadhanzome4/your-model-could-keep-learning-heres-why-it-doesn-t-a158236031cd)
-- [The Pioneers Are Betting Against LLMs](https://medium.com/@ramadhanzome4/the-pioneers-are-betting-against-llms-0be8c29c5de2)
-- [GPU DRAM Architecture, Explained Simply](https://medium.com/genaitrail/gpu-dram-architecture-explained-simply-a4eb4c4d8dcb)<!-- BLOG-POST-LIST:END -->
+- [The Pioneers Are Betting Against LLMs](https://medium.com/@ramadhanzome4/the-pioneers-are-betting-against-llms-0be8c29c5de2)<!-- BLOG-POST-LIST:END -->
 
 ---
 
